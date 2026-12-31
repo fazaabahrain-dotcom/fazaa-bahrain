@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://fazaabahrain-dotcom.github.io/fazaa-bahrain/sitemap.xml
