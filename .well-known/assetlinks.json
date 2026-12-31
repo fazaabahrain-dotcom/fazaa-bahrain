@@ -1,0 +1,1 @@
+[{"relation": ["delegate_permission/common.handle_all_urls"], "target": {"namespace": "android_app", "package_name": "bh.fazaa.preview", "sha256_cert_digests": ["9D:58:B9:C5:3C:23:85:1D:66:FC:63:82:E8:5C:7F:3A:5B:8A:FA:D8:B9:9F:15:45:6D:0B:8D:94:33:1B:79:B3"]}}]
